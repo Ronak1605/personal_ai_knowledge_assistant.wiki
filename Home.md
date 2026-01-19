@@ -14,7 +14,7 @@ strategy, and development workflow.
 - [[Roadmap]]
 
 ## Project Goals
-- Enable conversational search over personal documents
+- Enable conversational search over personal documents, including notes, e-mails, files
 - Preserve user privacy and data ownership
 - Provide a modular, extensible architecture
 
