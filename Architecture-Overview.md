@@ -20,5 +20,5 @@ The system follows a Retrieval-Augmented Generation (RAG) architecture.
    - Retrieves relevant context
    - Generates responses via an LLM
 
-# Data Flow
+## Data Flow
 Document → Chunking → Embedding → Vector Store → Retrieval → LLM Response
