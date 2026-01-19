@@ -1,4 +1,4 @@
-# Development Workflow
+# Development Workflow Plan
 
 ## Branching Model
 - `main`: stable
