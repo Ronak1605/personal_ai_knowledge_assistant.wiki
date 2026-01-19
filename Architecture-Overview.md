@@ -1,10 +1,8 @@
-# Architecture Overview
-
-## High-Level Design
+# High-Level Design
 
 The system follows a Retrieval-Augmented Generation (RAG) architecture.
 
-### Core Components
+## Core Components
 1. **Ingestion Service**
    - Parses documents (PDF, Markdown, Email)
    - Normalizes and chunks text
@@ -22,5 +20,5 @@ The system follows a Retrieval-Augmented Generation (RAG) architecture.
    - Retrieves relevant context
    - Generates responses via an LLM
 
-## Data Flow
+# Data Flow
 Document → Chunking → Embedding → Vector Store → Retrieval → LLM Response
